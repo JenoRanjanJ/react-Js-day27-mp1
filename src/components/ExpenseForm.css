@@ -1,0 +1,55 @@
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.expense-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 16px;
+}
+
+.expense-form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.expense-form input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.submit-btn, .cancel-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(45deg, #45a049, #4CAF50);
+}
+
+.cancel-btn {
+  background: linear-gradient(45deg, #f44336, #d32f2f);
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: linear-gradient(45deg, #d32f2f, #f44336);
+}

@@ -1,0 +1,17 @@
+.expense-list {
+  text-align: left;
+}
+
+.expense-list h2 {
+  margin-bottom: 20px;
+  color: white;
+  background: linear-gradient(45deg, #2196F3, #21CBF3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.expense-list p {
+  color: rgba(255, 255, 255, 0.8);
+  font-style: italic;
+}
